@@ -1,8 +1,8 @@
-# MeatyPrompts Architecture Project
+# Architecture Diagram Visualizer
 
 This repository contains a set of tools and a web application for
-visualising the current and target architectures of the MeatyPrompts
-platform.  The goal is to provide an interactive, drill‑down diagram
+visualising the current and target architectures of a given project.
+The goal is to provide an interactive, drill‑down diagram
 showing how the various services, modules and components fit together
 across different levels of detail, while remaining flexible enough to
 adapt to future changes.  The project is structured as a monorepo with
@@ -24,15 +24,15 @@ Two example diagrams are included:
 1. **Current architecture** – Parsed from the template repository.  It
    includes a mobile client, a FastAPI service with several routers, and a
    database.  The generated diagram is stored under
-   `diagrams/meatyprompts-current` and duplicated into
-   `apps/site/diagrams/meatyprompts-current` for the viewer.
+   `diagrams/*` and duplicated into
+   `apps/site/diagrams/*` for the viewer.
 2. **Target architecture** – A curated representation of the final
    system once all planned enhancements are complete, based on the build
    plan.  It introduces additional services such as the prompt vault,
    model‑aware prompt engine (MAPE), runs API, a/b orchestrator,
    adapters for OpenAI and Anthropic, and external integrations.  This
-   diagram lives under `diagrams/meatyprompts-target` and is copied into
-   `apps/site/diagrams/meatyprompts-target`.
+   diagram lives under `diagrams/*` and is copied into
+   `apps/site/diagrams/*`.
 
 ## Quick Start
 
@@ -43,14 +43,14 @@ To work on the viewer or regenerate diagrams locally:
 pnpm install
 
 # Build the shared packages
-pnpm -r --filter @meatyprompts/diagram-schema build
-pnpm -r --filter @meatyprompts/diagram-ingestor build
+pnpm -r --filter @{REPLACE}/diagram-schema build
+pnpm -r --filter @{REPLACE}/diagram-ingestor build
 
 # Generate the current diagram from a repository
-node scripts/generate-diagram.js path/to/meatyprompts-repo diagrams/meatyprompts-current
+node scripts/generate-diagram.js path/to/target-repo diagrams/{REPLACE}
 
 # Run the site
-pnpm --filter @meatyprompts/site dev
+pnpm --filter @{REPLACE}/site dev
 ```
 
 Visit `http://localhost:3000` to explore the diagrams.  Use the drop‑down
