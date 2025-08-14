@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mobile-to-api",
+    "from": "mobile-app",
+    "to": "api-service",
+    "meta": {
+      "protocol": "http",
+      "mode": "sync",
+      "boundary": "internal",
+      "direction": "uni",
+      "data": { "contract": "/api/v1/*" }
+    }
+  },
+  {
+    "id": "api-to-db",
+    "from": "api-service",
+    "to": "data-plane",
+    "meta": {
+      "protocol": "psql",
+      "mode": "sync",
+      "boundary": "internal",
+      "direction": "bi",
+      "data": { "contract": "ORM models" }
+    }
+  }
+]

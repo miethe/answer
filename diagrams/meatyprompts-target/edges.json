@@ -1,0 +1,11 @@
+[
+  { "id":"e1","from":"app-frontend","to":"api-gateway",
+    "meta":{"protocol":"http","mode":"sync","boundary":"internal","direction":"uni",
+      "data":{"contract":"OpenAPI /api/v1/*"}} },
+  { "id":"e2","from":"api-gateway","to":"auth-clerk",
+    "meta":{"protocol":"http","mode":"sync","boundary":"external","direction":"uni","data":{"contract":"Clerk JWT/Session"}} },
+  { "id":"e3","from":"api-gateway","to":"data-plane",
+    "meta":{"protocol":"psql","mode":"sync","boundary":"internal","direction":"bi","data":{"contract":"ORM models"}} },
+  { "id":"e4","from":"runs-api","to":"integrations",
+    "meta":{"protocol":"webhook","mode":"async","boundary":"external","direction":"bi","data":{"contract":"run.started/completed"}} }
+]

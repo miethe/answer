@@ -1,0 +1,103 @@
+[
+  {
+    "id": "mobile-app",
+    "label": "Mobile App",
+    "meta": {
+      "level": "L0",
+      "domain": "frontend",
+      "boundary": "internal",
+      "sourceRefs": [ { "repoPath": "apps/mobile", "lang": "ts" } ]
+    }
+  },
+  {
+    "id": "api-service",
+    "label": "API Service",
+    "meta": {
+      "level": "L0",
+      "domain": "api",
+      "boundary": "internal",
+      "sourceRefs": [ { "repoPath": "services/api", "lang": "python" } ],
+      "children": ["prompts-router", "collections-router", "imex-router", "lookups-router", "metadata-router", "tags-router", "webhooks-router"]
+    }
+  },
+  {
+    "id": "data-plane",
+    "label": "Database",
+    "meta": {
+      "level": "L0",
+      "domain": "data",
+      "boundary": "internal",
+      "sourceRefs": []
+    }
+  },
+  {
+    "id": "prompts-router",
+    "label": "Prompts API",
+    "meta": {
+      "level": "L1",
+      "domain": "api",
+      "boundary": "internal",
+      "sourceRefs": [ { "repoPath": "services/api/app/api/prompts", "lang": "python" } ]
+    }
+  },
+  {
+    "id": "collections-router",
+    "label": "Collections API",
+    "meta": {
+      "level": "L1",
+      "domain": "api",
+      "boundary": "internal",
+      "sourceRefs": [ { "repoPath": "services/api/app/api/collections", "lang": "python" } ]
+    }
+  },
+  {
+    "id": "imex-router",
+    "label": "Import/Export API",
+    "meta": {
+      "level": "L1",
+      "domain": "api",
+      "boundary": "internal",
+      "sourceRefs": [ { "repoPath": "services/api/app/api/imex", "lang": "python" } ]
+    }
+  },
+  {
+    "id": "lookups-router",
+    "label": "Lookups API",
+    "meta": {
+      "level": "L1",
+      "domain": "api",
+      "boundary": "internal",
+      "sourceRefs": [ { "repoPath": "services/api/app/api/endpoints/lookups.py", "lang": "python" } ]
+    }
+  },
+  {
+    "id": "metadata-router",
+    "label": "Metadata API",
+    "meta": {
+      "level": "L1",
+      "domain": "api",
+      "boundary": "internal",
+      "sourceRefs": [ { "repoPath": "services/api/app/api/endpoints/metadata.py", "lang": "python" } ]
+    }
+  },
+  {
+    "id": "tags-router",
+    "label": "Tags API",
+    "meta": {
+      "level": "L1",
+      "domain": "api",
+      "boundary": "internal",
+      "sourceRefs": [ { "repoPath": "services/api/app/api/endpoints/tags.py", "lang": "python" } ]
+    }
+  },
+  {
+    "id": "webhooks-router",
+    "label": "Webhooks API",
+    "meta": {
+      "level": "L1",
+      "domain": "api",
+      "boundary": "internal",
+      "sourceRefs": [ { "repoPath": "services/api/app/api/webhooks", "lang": "python" } ]
+    }
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "L0": { "rootIds": ["app-frontend", "api-gateway", "worker", "data-plane", "integrations"] },
+  "L1": { "rootIds": ["vault", "mape", "runs-api", "ab-orchestrator", "auth-clerk", "secrets-iface"] },
+  "L2": { "rootIds": [] },
+  "L3": { "rootIds": [] },
+  "L4": { "rootIds": [] }
+}

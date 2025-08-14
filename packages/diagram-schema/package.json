@@ -1,0 +1,14 @@
+{
+  "name": "@meatyprompts/diagram-schema",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "typescript": "^5.2.0"
+  }
+}

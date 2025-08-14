@@ -1,0 +1,7 @@
+{
+  "L0": { "rootIds": ["mobile-app", "api-service", "data-plane"] },
+  "L1": { "rootIds": ["prompts-router", "collections-router", "imex-router", "lookups-router", "metadata-router", "tags-router", "webhooks-router"] },
+  "L2": { "rootIds": [] },
+  "L3": { "rootIds": [] },
+  "L4": { "rootIds": [] }
+}

@@ -1,0 +1,19 @@
+[
+  { "id": "app-frontend", "label": "Web & RN Clients", "meta": { "level":"L0","domain":"frontend","boundary":"internal", "sourceRefs":[{"repoPath":"web/src","lang":"ts"},{"repoPath":"mobile/app","lang":"ts"}] } },
+  { "id": "api-gateway", "label": "FastAPI", "meta": { "level":"L0","domain":"api","boundary":"internal", "sourceRefs":[{"repoPath":"backend/api/main.py","lang":"python"}] } },
+  { "id": "worker", "label": "Worker & Orchestrator", "meta": { "level":"L0","domain":"worker","boundary":"internal" } },
+  { "id": "data-plane", "label": "Postgres + Redis + pgvector", "meta": { "level":"L0","domain":"data","boundary":"internal" } },
+  { "id": "integrations", "label": "Runners/Context/Automation", "meta": { "level":"L0","domain":"integrations","boundary":"external" } },
+  { "id": "vault", "label": "Prompt Vault & Versions", "meta": { "level":"L1","domain":"api","boundary":"internal", "children":["vault-service","vault-repo","vault-models"] } },
+  { "id": "vault-service", "label": "Vault Service", "meta": { "level":"L2","domain":"api","boundary":"internal" } },
+  { "id": "vault-repo", "label": "Vault Repository", "meta": { "level":"L2","domain":"api","boundary":"internal" } },
+  { "id": "vault-models", "label": "Vault Models", "meta": { "level":"L2","domain":"api","boundary":"internal" } },
+  { "id": "mape", "label": "Model-Aware Prompt Engine", "meta": { "level":"L1","domain":"api","boundary":"internal", "children":["adapter-openai","adapter-anthropic","prompt-registry"] } },
+  { "id": "adapter-openai", "label": "OpenAI Adapter", "meta": { "level":"L2","domain":"integrations","boundary":"external" } },
+  { "id": "adapter-anthropic", "label": "Anthropic Adapter", "meta": { "level":"L2","domain":"integrations","boundary":"external" } },
+  { "id": "prompt-registry", "label": "Prompt Registry", "meta": { "level":"L2","domain":"api","boundary":"internal" } },
+  { "id": "runs-api", "label": "Runs API + Webhooks", "meta": { "level":"L1","domain":"api","boundary":"internal" } },
+  { "id": "ab-orchestrator", "label": "A/B Orchestrator", "meta": { "level":"L1","domain":"worker","boundary":"internal" } },
+  { "id": "auth-clerk", "label": "Clerk", "meta": { "level":"L1","domain":"auth","boundary":"external" } },
+  { "id": "secrets-iface", "label": "Secrets Interface", "meta": { "level":"L1","domain":"secrets","boundary":"internal" } }
+]
